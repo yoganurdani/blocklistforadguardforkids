@@ -1,0 +1,6 @@
+! This blocklist helps to restrict access to Content that not good for kids. Contribute at https://github.com/yoganurdani/blocklistforadguardforkids
+! Last updated: 2026-12-29
+||youtube.com^
+||youtu.be^
+||googlevideo.com^
+||ytimg.com^
